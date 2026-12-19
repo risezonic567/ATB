@@ -11094,4 +11094,273 @@ Head over to <a href="https://www.airlinesticketbooking.com/" class="text-blue-6
     <p class="mt-3"><b>7. Are cheap airline tickets worth it?</b><br/>Yes, if the restrictions suit your trip. Just read the rules on baggage, changes and refunds so a low fare doesn't turn expensive later.</p>
 `,
   },
+  {
+    id: 60,
+    slug: "airline-baggage-fees-comparison-what-us-airlines-charge-in-2026",
+    metatitle: "US Airline Baggage Fees Compared: Carry-On & Checked Costs",
+    metadescription:
+      "Airline baggage fees comparison for 2026: carry-on rules, checked bag fees by airline, and practical ways to avoid baggage fees on your next flight.",
+    canonical:
+      "https://www.airlinesticketbooking.com/blog/airline-baggage-fees-comparison-what-us-airlines-charge-in-2026",
+
+    title: "Airline Baggage Fees Comparison: What US Airlines Charge in 2026",
+    category: "Cheap International Flights",
+    date: "2026-12-19",
+    author: "Airlineticketbooking Team",
+    authorAvatar:
+      "https://airlinesticketbooking.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png",
+
+    readingTime: "10 min read",
+    views: 1100,
+    likes: 115,
+    popularScore: 0,
+
+    image: "/blogImage/blog60/Thoughtful Flight Planning at Home.png",
+    coverImage: "/blogImage/blog60/Thoughtful Flight Planning at Home.png",
+
+    tags: ["Baggage Fees", "US Airlines", "Travel Tips"],
+
+    excerpt:
+      "You found a $100 flight. Great. Then you add a checked bag, pick a seat, and the \"deal\" is suddenly more expensive than the $150 ticket on another airline. This happens all the time, and it has gotten worse.",
+
+    relatedPosts: [1, 3],
+
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.airlinesticketbooking.com/blog/airline-baggage-fees-comparison-what-us-airlines-charge-in-2026#article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.airlinesticketbooking.com/blog/airline-baggage-fees-comparison-what-us-airlines-charge-in-2026"
+          },
+          "headline": "Airline Baggage Fees Comparison: What US Airlines Charge in 2026",
+          "description": "Airline baggage fees comparison for 2026: carry-on rules, checked bag fees by airline, and practical ways to avoid baggage fees on your next flight.",
+          "image": "https://www.airlinesticketbooking.com/blogImage/blog60/Thoughtful Flight Planning at Home.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Airlineticketbooking Team"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Airlines Ticket Booking",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://airlinesticketbooking.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png"
+            }
+          },
+          "datePublished": "2026-12-19",
+          "dateModified": "2026-12-19"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.airlinesticketbooking.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.airlinesticketbooking.com/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Airline Baggage Fees Comparison: What US Airlines Charge in 2026",
+              "item": "https://www.airlinesticketbooking.com/blog/airline-baggage-fees-comparison-what-us-airlines-charge-in-2026"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which US airline still offers free checked bags?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No major US airline gives free checked bags to everyone anymore. Southwest used to, but it ended that policy in 2025. You can still get a free bag through elite status, a co-branded credit card, or a premium cabin ticket."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a checked bag usually cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For domestic economy flights, the first checked bag now typically costs about $45, with a second bag around $55. American and United charge slightly more at the airport, and JetBlue's price depends on your travel dates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do all airlines include a free carry-on?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Most major carriers do, but Frontier and Allegiant charge for a full-size carry-on. A small personal item that fits under the seat is usually free."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it cheaper to pay for a bag online or at the airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Online, almost always. American and United knock a few dollars off if you prepay, and the airport counter is where you'll pay the most."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I skip baggage fees completely?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Travel with just a carry-on and a personal item, or use an airline credit card or elite status that includes free checked bags."
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    content: `
+    <p>You found a $100 flight. Great. Then you add a checked bag, pick a seat, and the "deal" is suddenly more expensive than the $150 ticket on another airline.</p>
+    <p class="mt-3">This happens all the time, and it has gotten worse. In April 2026, every major US airline raised its checked bag fees within a couple of weeks of each other, and the typical first bag now costs around $45. So before you book, an airline baggage fees comparison is worth five minutes of your time. It can save you more than hunting for a cheaper base fare.</p>
+    <p class="mt-3">Below, we break down carry-on and checked bag costs across the main US carriers, what changes the price you pay, and how to avoid baggage fees altogether. At <a href="https://www.airlinesticketbooking.com/contact-us" class="text-blue-600 underline">AirlinesTicketBooking</a>, we want you to see the real cost of a trip before you hit "pay," not at the airport counter.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Why Baggage Fees Matter More Than Ever</h2>
+    <p>Airlines keep ticket prices low so they rank higher on search results, then earn the difference through add-ons. Bags and seats are the biggest ones.</p>
+    <p class="mt-3">For a solo traveler with one bag, an extra $45 each way is annoying. For a family of four with three checked bags, it adds up to hundreds of dollars on a round trip. That is why the cheapest fare and the cheapest trip are often two different things.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Carry-On Bag Fees at US Airlines</h2>
+    <p>Carry-on rules split the airlines into two camps.</p>
+    <p class="mt-3"><b>Airlines that include a carry-on on standard economy fares</b></p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li>American Airlines</li>
+      <li>Delta Air Lines</li>
+      <li>United Airlines</li>
+      <li>Alaska Airlines</li>
+      <li>Southwest Airlines</li>
+      <li>JetBlue (on most fares)</li>
+    </ul>
+    <p class="mt-3">On these airlines, a standard economy ticket generally covers one carry-on plus one personal item such as a purse, laptop bag or small backpack. The exception is basic economy on some carriers, so always read the fare rules before you buy.</p>
+    <p class="mt-3"><b>Airlines that charge for carry-ons</b></p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Frontier:</b> charges for a full-size carry-on. In a sample trip priced by PIRG, a carry-on cost $69. A personal item that fits under the seat is usually free.</li>
+      <li><b>Allegiant:</b> carry-on fees run from $10 to $75, depending on when you add the bag.</li>
+    </ul>
+    <p class="mt-3">If you are comparing <a href="https://www.airlinesticketbooking.com/flight-booking-services" class="text-blue-600 underline">carry-on bag fees at US airlines</a>, this is where the gap is widest. A budget fare plus a carry-on can easily cost more than a full-service ticket that includes one.</p>
+    <p class="mt-3">One more change worth knowing: Spirit Airlines is no longer operating as of May 2026, so you will not find it in a current comparison.</p>
+
+    <img src="/blogImage/blog60/Airport Check-In and Luggage Weighing.png" alt="Airport Check-In and Luggage Weighing" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Checked Bag Fees by Airline</h2>
+    <p>Here is where the main carriers stand for domestic economy travel, based on published rates in spring 2026.</p>
+
+    <div class="overflow-x-auto mt-4 mb-4">
+      <table class="w-full border-collapse border border-gray-300 text-sm">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="border border-gray-300 px-3 py-2 text-left">Airline</th>
+            <th class="border border-gray-300 px-3 py-2 text-left">First Bag</th>
+            <th class="border border-gray-300 px-3 py-2 text-left">Second Bag</th>
+            <th class="border border-gray-300 px-3 py-2 text-left">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">American Airlines</td>
+            <td class="border border-gray-300 px-3 py-2">$50 ($45 prepaid)</td>
+            <td class="border border-gray-300 px-3 py-2">$60 ($55 prepaid)</td>
+            <td class="border border-gray-300 px-3 py-2">Basic economy adds $5 per bag on tickets bought on or after May 18, 2026</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">United Airlines</td>
+            <td class="border border-gray-300 px-3 py-2">$50 ($45 prepaid)</td>
+            <td class="border border-gray-300 px-3 py-2">$60 ($55 prepaid)</td>
+            <td class="border border-gray-300 px-3 py-2">Prepay cheaper</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">Delta Air Lines</td>
+            <td class="border border-gray-300 px-3 py-2">$45</td>
+            <td class="border border-gray-300 px-3 py-2">$55</td>
+            <td class="border border-gray-300 px-3 py-2">Lowest seat selection fees of the big six</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">Alaska Airlines</td>
+            <td class="border border-gray-300 px-3 py-2">$45</td>
+            <td class="border border-gray-300 px-3 py-2">$55</td>
+            <td class="border border-gray-300 px-3 py-2">For tickets bought on or after April 10, 2026</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">Southwest Airlines</td>
+            <td class="border border-gray-300 px-3 py-2">$45</td>
+            <td class="border border-gray-300 px-3 py-2">$55</td>
+            <td class="border border-gray-300 px-3 py-2">No longer offers free checked bags to everyone</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">JetBlue</td>
+            <td class="border border-gray-300 px-3 py-2">From $49</td>
+            <td class="border border-gray-300 px-3 py-2">From $69</td>
+            <td class="border border-gray-300 px-3 py-2">Varies by travel dates, and costs more within 24 hours of departure</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">Frontier</td>
+            <td class="border border-gray-300 px-3 py-2">$69 and up on a sample trip</td>
+            <td class="border border-gray-300 px-3 py-2">Varies</td>
+            <td class="border border-gray-300 px-3 py-2">Varies by route and when you pay</td>
+          </tr>
+          <tr>
+            <td class="border border-gray-300 px-3 py-2">Allegiant</td>
+            <td class="border border-gray-300 px-3 py-2">$15 to $70</td>
+            <td class="border border-gray-300 px-3 py-2">Varies</td>
+            <td class="border border-gray-300 px-3 py-2">Airport price is $75 each way</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>A few things stand out. Delta, Alaska and Southwest sit at the lower end, while <a href="https://www.airlinesticketbooking.com/airline/united" class="text-blue-600 underline">American and United</a> cost a little more at the airport. JetBlue uses dynamic pricing for bags, so the same bag can cost different amounts on different dates. And at the budget carriers, the price changes depending on how early you add the bag.</p>
+    <p class="mt-3">Please note: these are standard economy fees for US domestic flights. International routes follow different rules, and airlines update prices often, so confirm on the airline's website before you book.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">What Changes the Fee You Pay</h2>
+    <p>Two passengers on the same flight can pay very different amounts. Here is why.</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Fare type.</b> Premium economy, business and first class usually include at least one checked bag. Basic economy often does not.</li>
+      <li><b>Loyalty status.</b> Elite members of most airline programs get free checked bags, and sometimes priority handling too.</li>
+      <li><b>Airline credit cards.</b> Many co-branded cards include a free first checked bag for you and, on some cards, several people on your reservation. If you check bags a few times a year, the annual fee can pay for itself quickly.</li>
+      <li><b>Route.</b> Domestic, international and island routes each have their own baggage rules.</li>
+      <li><b>When you pay.</b> Adding a bag online ahead of time is almost always cheaper than paying at the airport. At some airlines the price jumps again if you add it within 24 hours of departure.</li>
+    </ul>
+
+    <img src="/blogImage/blog60/Couple Packing for a Journey.png" alt="Couple Packing for a Journey" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">How to Avoid Baggage Fees</h2>
+    <p>You cannot dodge fees entirely every time, but you can cut them down a lot.</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Travel with a carry-on and a personal item.</b> On airlines that include a carry-on, this is the easiest way to pay nothing extra.</li>
+      <li><b>Pay for bags online.</b> If you do need a checked bag, add it during booking or well before you head to the airport.</li>
+      <li><b>Use the right credit card.</b> A co-branded airline card with free checked bags helps most if you fly the same airline regularly.</li>
+      <li><b>Build status with one airline.</b> Elite benefits include free bags, but they only pay off if you stay loyal.</li>
+      <li><b>Pack smarter as a group.</b> Families can often combine items into fewer, fuller bags, as long as each stays under the weight limit.</li>
+      <li><b>Ship or wear the bulky stuff.</b> Heavy coats and boots take up the most room, so wear them on the plane instead of packing them.</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Compare the Whole Trip, Not Just the Fare</h2>
+    <p>Before you book, add up the full cost: ticket, bags, seat selection and anything else the airline charges extra for. A $59 fare with a $69 carry-on and a $69 checked bag is not a $59 flight.</p>
+    <p class="mt-3">That is the idea behind how we work at AirlinesTicketBooking. We would rather you know the real price up front and pick the airline that suits your trip than be surprised at check-in.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">FAQs</h2>
+    <p class="mt-3"><b>1. Which US airline still offers free checked bags?</b><br/>No major US airline gives free checked bags to everyone anymore. Southwest used to, but it ended that policy in 2025. You can still get a free bag through elite status, a co-branded credit card, or a premium cabin ticket.</p>
+    <p class="mt-3"><b>2. How much does a checked bag usually cost?</b><br/>For domestic economy flights, the first checked bag now typically costs about $45, with a second bag around $55. American and United charge slightly more at the airport, and JetBlue's price depends on your travel dates.</p>
+    <p class="mt-3"><b>3. Do all airlines include a free carry-on?</b><br/>No. Most major carriers do, but Frontier and Allegiant charge for a full-size carry-on. A small personal item that fits under the seat is usually free.</p>
+    <p class="mt-3"><b>4. Is it cheaper to pay for a bag online or at the airport?</b><br/>Online, almost always. American and United knock a few dollars off if you prepay, and the airport counter is where you'll pay the most.</p>
+    <p class="mt-3"><b>5. How can I skip baggage fees completely?</b><br/>Travel with just a carry-on and a personal item, or use an airline credit card or elite status that includes free checked bags.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Final Thoughts</h2>
+    <p>An airline baggage fees comparison takes a few minutes, but it can change which flight you book. Full-service airlines mostly include a carry-on and charge around $45 to $50 for the first checked bag. Budget carriers like Frontier and Allegiant charge for almost everything, and the price depends on when you add it. Whichever you choose, prepaying online and packing light will keep your costs down.</p>
+    <p class="mt-3">Planning a trip soon? Have a look at <a href="https://www.airlinesticketbooking.com/" class="text-blue-600 underline">AirlinesTicketBooking</a> and see which flights actually work out cheaper once bags are counted.</p>
+`,
+  },
 ];
