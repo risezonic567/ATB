@@ -11801,4 +11801,196 @@ Head over to <a href="https://www.airlinesticketbooking.com/" class="text-blue-6
     <p class="mt-3"><b>7. Is it better to book early or wait for a price drop?</b><br/>For peak seasons and long-haul trips, book early. For flexible off-peak travel, you can watch prices for a short while, but don't wait too long.</p>
 `,
   },
+  {
+    id: 63,
+    slug: "flight-cancelled-by-the-airline-dot-refund-rules-for-cancelled-flights-explained",
+    metatitle: "DOT Refund Rules for Cancelled Flights: Your Rights",
+    metadescription:
+      "Know the DOT refund rules for cancelled flights: when you get your money back, how long it takes, and what to do if the airline cancels or changes your trip.",
+    canonical:
+      "https://www.airlinesticketbooking.com/blog/flight-cancelled-by-the-airline-dot-refund-rules-for-cancelled-flights-explained",
+
+    title: "Flight Cancelled by the Airline? DOT Refund Rules for Cancelled Flights Explained",
+    category: "Cheap International Flights",
+    date: "2026-12-21",
+    author: "Airlineticketbooking Team",
+    authorAvatar:
+      "https://airlinesticketbooking.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png",
+
+    readingTime: "10 min read",
+    views: 1100,
+    likes: 115,
+    popularScore: 0,
+
+    image: "/blogImage/blog63/Worried Family Awaiting Their Flight.png",
+    coverImage: "/blogImage/blog63/Worried Family Awaiting Their Flight.png",
+
+    tags: ["DOT Refund Rules", "Flight Cancellation", "Passenger Rights"],
+
+    excerpt:
+      "A cancellation message usually arrives at the worst time, often with a new flight already picked for you and a button asking you to accept it. Pause before you tap. That one choice can decide whether you get your money back.",
+
+    relatedPosts: [1, 3],
+
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.airlinesticketbooking.com/blog/flight-cancelled-by-the-airline-dot-refund-rules-for-cancelled-flights-explained#article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.airlinesticketbooking.com/blog/flight-cancelled-by-the-airline-dot-refund-rules-for-cancelled-flights-explained"
+          },
+          "headline": "Flight Cancelled by the Airline? DOT Refund Rules for Cancelled Flights Explained",
+          "description": "Know the DOT refund rules for cancelled flights: when you get your money back, how long it takes, and what to do if the airline cancels or changes your trip.",
+          "image": "https://www.airlinesticketbooking.com/blogImage/blog63/Worried Family Awaiting Their Flight.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Airlineticketbooking Team"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Airlines Ticket Booking",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://airlinesticketbooking.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png"
+            }
+          },
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.airlinesticketbooking.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.airlinesticketbooking.com/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Flight Cancelled by the Airline? DOT Refund Rules for Cancelled Flights Explained",
+              "item": "https://www.airlinesticketbooking.com/blog/flight-cancelled-by-the-airline-dot-refund-rules-for-cancelled-flights-explained"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Only my flight number changed. Can I get a refund?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually not for now. DOT has said it will not enforce refunds for a number change alone, if you are rebooked and there is no significant change or delay. This temporary policy runs until July 7, 2027."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I paid with miles. What do I get back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Refunds go back the way you paid, so miles used for the ticket should return to your account."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I cancel first if I think my flight will be cancelled?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It's better to wait. If you cancel a non-refundable ticket yourself, you may lose the refund you would have received had the airline cancelled it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "If I take a voucher, how long is it valid?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vouchers or credits offered instead of a refund must stay valid for at least five years. Read the conditions before you agree."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does booking through an online travel agency change my rights?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can still get a fare refund for a cancelled flight. However, the airline 24-hour free cancellation rule does not apply to agency bookings, so check the agency's own terms."
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    content: `
+    <p>A cancellation message usually arrives at the worst time, often with a new flight already picked for you and a button asking you to accept it. Pause before you tap. That one choice can decide whether you get your money back.</p>
+    <p class="mt-3">The DOT refund rules for cancelled flights come from the U.S. Department of Transportation, and they cover flights to, from and within the United States, including those run by foreign airlines. Here is what your airline refund rights look like in plain English. If you typed <a href="https://www.airlinesticketbooking.com/contact-us" class="text-blue-600 underline">"airline cancelled my flight refund"</a> into Google from an airport floor, start here.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">When Are You Entitled to a Refund?</h2>
+    <p>If the airline cancels your flight and you choose not to travel, you are owed a refund. The reason does not matter. Weather, a mechanical fault or a missing crew all count, and it applies to non-refundable fares too.</p>
+    <p class="mt-3">You only give up the money if you accept something else, such as another flight, a travel credit, a voucher or miles.</p>
+
+    <img src="/blogImage/blog63/Puzzled Traveller at the Airport.png" alt="Puzzled Traveller at the Airport" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Big Schedule Changes Count Too</h2>
+    <p>Your <a href="https://www.airlinesticketbooking.com/airline/all" class="text-blue-600 underline">airline refund rights</a> also apply when the flight still operates but is no longer the trip you bought. You can turn it down and take a refund if:</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li>You would leave 3 or more hours early on a domestic trip, or 6 or more hours early on an international one.</li>
+      <li>You would arrive 3 or more hours late on a domestic trip, or 6 or more hours late internationally.</li>
+      <li>Your departure or arrival airport changes.</li>
+      <li>The new itinerary has more connections.</li>
+      <li>You are moved to a lower class of service.</li>
+    </ul>
+    <p class="mt-3">Travellers with disabilities are also covered if a connecting airport changes, or if a replacement aircraft lacks an accessibility feature they need.</p>
+    <p class="mt-3">If you are downgraded and still fly, you won't get the whole fare back, but the airline must refund the fare difference.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Fees You Can Get Back</h2>
+    <p>Paid extras are refundable when you don't receive them through no fault of your own. This includes seat selection, checked bags, Wi-Fi, meals and entertainment.</p>
+    <p class="mt-3">Bag fees can also be refunded if your luggage is lost or badly delayed. On domestic flights, that means more than 12 hours after arrival. For a delayed bag, you need to file a mishandled baggage report with the airline.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">How Long Does the Refund Take?</h2>
+    <p>Under the DOT refund rules for cancelled flights, the deadline depends on how you paid:</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Credit card:</b> within 7 business days of the refund becoming due.</li>
+      <li><b>Cash, check, debit card or other methods:</b> within 20 calendar days.</li>
+    </ul>
+    <p class="mt-3">The money should go back to your original form of payment. When you book directly with an airline, the refund should be automatic if you reject the alternative, or if you don't respond and don't take it. Still, watch your email and texts, because airlines can set a deadline for replying to their offers.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Airline Cancelled My Flight Refund: 5 Steps to Follow</h2>
+    <ol class="list-decimal ml-6 space-y-2 mt-3">
+      <li><b>Save the notice.</b> Screenshot the email, text or app alert, along with your original itinerary.</li>
+      <li><b>Read the offer before accepting.</b> If you want cash, don't accept the new flight or voucher.</li>
+      <li><b>Find out who charged you.</b> Your card statement shows whether the airline or a travel agent took the payment. That company handles the fare refund. This applies to AirlinesTicketBooking customers as well.</li>
+      <li><b>Ask in writing.</b> Give your booking reference, flight number, date and the amount paid. For bag or seat fees, contact the airline, even if an agent sold you the ticket.</li>
+      <li><b>Escalate if needed.</b> If the deadline passes, file a complaint with the DOT.</li>
+    </ol>
+
+    <img src="/blogImage/blog63/Airport Check-In Assistance (1).png" alt="Airport Check-In Assistance" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Flight Cancellation Compensation USA: What Is Actually Owed?</h2>
+    <p>A refund returns what you paid. Compensation is extra, and U.S. federal rules generally don't require airlines to pay cash for a cancelled flight. So when you read about <a href="https://www.airlinesticketbooking.com/travel-insurance" class="text-blue-600 underline">flight cancellation compensation USA</a> travellers can claim, check what is law and what is airline policy.</p>
+    <p class="mt-3">Many airlines promise meals, hotel stays or free rebooking when the disruption is their own fault. Compare these promises on the DOT airline customer service dashboard, and keep your receipts if you have to pay for anything yourself.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Frequently Asked Questions</h2>
+    <p class="mt-3"><b>1. Only my flight number changed. Can I get a refund?</b><br/>Usually not for now. DOT has said it will not enforce refunds for a number change alone, if you are rebooked and there is no significant change or delay. This temporary policy runs until July 7, 2027.</p>
+    <p class="mt-3"><b>2. I paid with miles. What do I get back?</b><br/>Refunds go back the way you paid, so miles used for the ticket should return to your account.</p>
+    <p class="mt-3"><b>3. Should I cancel first if I think my flight will be cancelled?</b><br/>It's better to wait. If you cancel a non-refundable ticket yourself, you may lose the refund you would have received had the airline cancelled it.</p>
+    <p class="mt-3"><b>4. If I take a voucher, how long is it valid?</b><br/>Vouchers or credits offered instead of a refund must stay valid for at least five years. Read the conditions before you agree.</p>
+    <p class="mt-3"><b>5. Does booking through an online travel agency change my rights?</b><br/>You can still get a fare refund for a cancelled flight. However, the airline 24-hour free cancellation rule does not apply to agency bookings, so check the agency's own terms.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Final Thoughts</h2>
+    <p>Before you accept anything, decide what you actually want: to travel, or to get your money back. Knowing the DOT refund rules for cancelled flights helps you make that call calmly, and knowing your airline refund rights helps you follow up if payment is late.</p>
+    <p class="mt-3">Planning your next trip? Search flights on <a href="https://www.airlinesticketbooking.com/" class="text-blue-600 underline">AirlinesTicketBooking</a> and check the fare conditions before you pay.</p>
+    <p class="mt-3"><i>This article is general information, not legal advice. Rules can change, so check the DOT refunds page for the latest position.</i></p>
+`,
+  },
 ];
